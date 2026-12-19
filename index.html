@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Дмитрий Карпухин, Александр Туркин, Алексей Романенко — герои нашей Бригады</title>
+<meta name="description" content="Дмитрий Карпухин, Александр Туркин, Алексей Романенко — герои нашей Бригады">
+<style>
+  :root {
+    color-scheme: light dark;
+    --bg: #ffffff;
+    --fg: #111111;
+    --muted: #666666;
+    --line: #e5e5e5;
+    --accent: #111111;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0d0d0d;
+      --fg: #f5f5f5;
+      --muted: #999999;
+      --line: #262626;
+      --accent: #f5f5f5;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--fg);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+  }
+  main {
+    max-width: 640px;
+    margin: 0 auto;
+    padding: 96px 24px 64px;
+  }
+  h1 {
+    font-size: clamp(2rem, 6vw, 3rem);
+    line-height: 1.1;
+    letter-spacing: -0.03em;
+    margin: 0 0 8px;
+  }
+  .role {
+    color: var(--muted);
+    font-size: 1rem;
+    margin: 0 0 40px;
+  }
+  p { margin: 0 0 20px; }
+  h2 {
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+    color: var(--muted);
+    font-weight: 600;
+    margin: 48px 0 16px;
+  }
+  ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    border-top: 1px solid var(--line);
+  }
+  li { border-bottom: 1px solid var(--line); }
+  li a {
+    display: flex;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 14px 0;
+    color: var(--fg);
+    text-decoration: none;
+    transition: opacity 0.15s ease;
+  }
+  li a:hover { opacity: 0.55; }
+  li span { color: var(--muted); }
+  footer {
+    margin-top: 64px;
+    padding-top: 24px;
+    border-top: 1px solid var(--line);
+    color: var(--muted);
+    font-size: 0.875rem;
+  }
+  a.inline {
+    color: var(--accent);
+    text-underline-offset: 3px;
+  }
+</style>
+</head>
+<body>
+<main>
+  <h2>Герои</h2>
+  <ul><li>
+  <h1>Дмитрий Карпухин</h1>
+  <p class="role">Директор · Казань</p>
+  <p>ранее был руководителем ООО «УК «Солнечный Город» и ООО «УК «Чистое Небо».</p>
+
+    </li>
+    <li>
+  <h1>Александр Туркин</h1>
+  <p class="role">Директор · Казань</p>
+  <p>сменил его на посту директора этих же компаний с 22 августа 2017 года.</p>
+
+      </li>
+    <li>
+  <h1>Алексей Романенко</h1>
+  <p class="role">Директор · Казань</p>
+  <p>с июля 2024 года возглавляет ООО «УК «Дома у Сада», где до него руководителями также были Туркин и Карпухин.</p>
+
+      </li></ul>
+    
+  <h2>Проекты</h2>
+  <ul>
+    <li><a href="#">Taskflow <span>планировщик</span></a></li>
+    <li><a href="#">Tiny API <span>open source</span></a></li>
+    <li><a href="#">Notes <span>Pet-проект</span></a></li>
+  </ul>
+
+  <h2>Контакты</h2>
+  <p>
+    <a class="inline" href="mailto:hello@example.com">hello@example.com</a><br>
+    <a class="inline" href="https://github.com/username">GitHub</a> ·
+    <a class="inline" href="https://t.me/username">Telegram</a>
+  </p>
+
+  <footer>© 2027 Паразитов.нет</footer>
+</main>
+</body>
+</html>
